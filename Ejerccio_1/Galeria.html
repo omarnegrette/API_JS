@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería Visual</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Dis" rel="stylesheet">
+<link rel="stylesheet" href="/API_JS/Ejerccio_1/Galeria.css">
+</head>
+<body>
+<header>
+  <div class="logo">NABÍ<span>.ive</span></div>
+  <div class="header-meta">
+    Galería Visual<br>
+    Colección 2025–2026<br>
+    10 fotografías
+  </div>
+</header>
+
+<div class="filter-bar" id="filterBar">
+  <button class="filter-btn active" data-filter="all">Todas</button>
+  <button class="filter-btn" data-filter="naturaleza">Naturaleza</button>
+  <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+  <button class="filter-btn" data-filter="vida">Vida urbana</button>
+  <button class="filter-btn" data-filter="retrato">Retrato</button>
+</div>
+
+<div class="count-bar" id="countBar">Mostrando 10 fotos</div>
+
+<div class="gallery" id="gallery"></div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">✕</button>
+  <div class="lb-content">
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <div class="lb-info">
+      <div class="lb-number" id="lbNumber"></div>
+      <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-location" id="lbLocation"></div>
+      <div class="lb-desc" id="lbDesc"></div>
+      <div class="lb-meta" id="lbMeta"></div>
+      <div class="lb-nav">
+        <button id="lbPrev">← Anterior</button>
+        <button id="lbNext">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/API_JS/Ejerccio_1/Galeria.js"></script>
+</body>
+</html>
+
+    
+    
